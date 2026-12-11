@@ -1,0 +1,7 @@
+@ObjectModel.leadingEntity.name: 'ZI_BillingConsolidatio_S'
+@AbapCatalog.extensibility.extensible: true
+define service ZUI_BILLINGCONSOLIDATIO
+  provider contracts odata_v4_ui {
+  expose ZI_BillingConsolidatio_S as BillingConsolidaAll;
+  expose ZI_BillingConsolidatio   as BillingConsolidatio;
+}

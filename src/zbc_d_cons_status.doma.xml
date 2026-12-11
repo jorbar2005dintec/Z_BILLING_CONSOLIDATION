@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DOMA" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD01V>
+    <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DATATYPE>CHAR</DATATYPE>
+    <LENG>000012</LENG>
+    <OUTPUTLEN>000012</OUTPUTLEN>
+    <VALEXI>X</VALEXI>
+    <DDTEXT>Billing Consolidation Status</DDTEXT>
+    <DOMMASTER>E</DOMMASTER>
+   </DD01V>
+   <DD07V_TAB>
+    <DD07V>
+     <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+     <VALPOS>0001</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>READY</DOMVALUE_L>
+     <DDTEXT>Ready for BDR creation</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+     <VALPOS>0002</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>IN_PROCESS</DOMVALUE_L>
+     <DDTEXT>BDR creation is currently running</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+     <VALPOS>0003</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>BDR_CREATE</DOMVALUE_L>
+     <DDTEXT>BDR was successfully created</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+     <VALPOS>0004</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>FINAL_BILL</DOMVALUE_L>
+     <DDTEXT>Final Billing Document was created</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+     <VALPOS>0005</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>COMPLETED</DOMVALUE_L>
+     <DDTEXT>Processing Completed</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+     <VALPOS>0006</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>ERROR</DOMVALUE_L>
+     <DDTEXT>Processing failed</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+     <VALPOS>0007</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>HEADER_UPD</DOMVALUE_L>
+     <DDTEXT>Final Invoice Header Updated</DDTEXT>
+    </DD07V>
+    <DD07V>
+     <DOMNAME>ZBC_D_CONS_STATUS</DOMNAME>
+     <VALPOS>0008</VALPOS>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DOMVALUE_L>ACCT_PEND</DOMVALUE_L>
+     <DDTEXT>Accounting Posting Pending</DDTEXT>
+    </DD07V>
+   </DD07V_TAB>
+  </asx:values>
+ </asx:abap>
+</abapGit>

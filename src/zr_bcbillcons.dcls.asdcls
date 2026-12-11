@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_BCBILLCONS'
+@MappingRole: true
+define role ZR_BCBILLCONS {
+  grant select on ZR_BCBILLCONS
+  where TRUE;
+}

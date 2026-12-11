@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Manage billing document consolidation",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Billing Consolidation"
+  },
+  "ui5AppDetails": {
+    "appId": "zbc_billing_consolidation"
+  },
+  "navigation": {
+    "targetMappingId": "ZUI_BILL_COLLEC_UI5R_TM",
+    "semanticObject": "BillingConsolidation",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZUI_BILL_COLLEC_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Billing Consolidation"
+      }
+    }
+  ]
+}

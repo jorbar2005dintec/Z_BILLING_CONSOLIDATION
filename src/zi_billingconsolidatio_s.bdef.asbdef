@@ -1,0 +1,99 @@
+managed with additional save implementation in class ZBP_I_BILLINGCONSOLIDATIO_S unique;
+strict ( 1 );
+with draft;
+define behavior for ZI_BillingConsolidatio_S alias BillingConsolidaAll
+draft table ZBC_CONSTA__D_S
+with unmanaged save
+lock master total etag LastChangedAtMax
+authorization master( global )
+{
+  field ( readonly )
+   SingletonID;
+
+  field ( features : instance )
+   TransportRequestID;
+
+  field ( notrigger )
+   SingletonID,
+   LastChangedAtMax;
+
+
+  update;
+  internal create;
+  internal delete;
+
+  draft action ( features : instance ) Edit with additional implementation;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare {
+    validation BillingConsolidatio ~ ValidateDataConsistency;
+  }
+  action ( features : instance ) SelectCustomizingTransptReq parameter D_SelectCustomizingTransptReqP result [1] $self;
+
+  association _BillingConsolidatio { create ( features : instance ); with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT
+  {
+    create;
+    update;
+  }
+
+  side effects
+  {
+    action SelectCustomizingTransptReq affects
+        $self;
+  }
+
+}
+
+define behavior for ZI_BillingConsolidatio alias BillingConsolidatio ##UNMAPPED_FIELD[SingletonID]
+persistent table ZBC_CONSTA_T
+draft table ZBC_CONSTA_T_D
+etag master LocalLastChangedAt
+lock dependent by _BillingConsolidaAll
+authorization dependent by _BillingConsolidaAll
+{
+  field ( mandatory : create )
+   Language,
+   ProcessingStatus;
+
+  field ( readonly )
+   SingletonID,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   Language,
+   ProcessingStatus;
+
+  field ( notrigger )
+   SingletonID,
+   LocalLastChangedAt;
+
+
+  update( features : global );
+  delete( features : global );
+
+  mapping for ZBC_CONSTA_T
+  {
+    Language = LANGUAGE;
+    ProcessingStatus = PROCESSING_STATUS;
+    StatusText = STATUS_TEXT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+  association _BillingConsolidaAll { with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT
+  {
+    create;
+    update;
+    delete;
+  }
+  validation ValidateDataConsistency on save
+  {
+    create;
+    update;
+  }
+
+}

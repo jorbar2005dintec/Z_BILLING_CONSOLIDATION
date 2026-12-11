@@ -1,0 +1,177 @@
+managed implementation in class ZBP_R_BILLINGCONSOLIDATION unique;
+
+strict ( 2 );
+
+with draft;
+
+extensible;
+
+
+define behavior for ZR_BCBILLCONS alias ZrBcbillcons
+
+persistent table zbc_billcons
+
+extensible
+
+draft table zbc_billconsd
+
+etag master LocalLastChangedAt
+
+lock master total etag LastChangedAt
+
+authorization master ( global )
+
+{
+  field ( readonly )
+    ConsolidationUUID,
+    BillingDocumentRequest,
+    ConsolidatedBillingDoc,
+    ProcessingStatus,
+    ProcessingStatusText,
+    Remarks,
+    RetryCount,
+    ApplicationJobName,
+    ApplicationJobRunID,
+    ProcessingStartedAt,
+    ProcessingCompletedAt,
+    LocalCreatedBy,
+    LocalCreatedAt,
+    LocalLastChangedBy,
+    LocalLastChangedAt,
+    LastChangedAt;
+
+
+  field ( numbering : managed )
+    ConsolidationUUID;
+
+
+  field ( readonly : update )
+    SourceDocumentReferenceID,
+    SourceBillingNetAmount;
+
+
+  field ( mandatory : create, readonly : update )
+    SourceBillingDocument,
+    SourceBillingDate,
+    Customer,
+    Sucursal,
+    CompanyCode,
+    TransactionCurrency;
+
+
+  determination SetInitialValues on modify
+  {
+    create;
+  }
+
+
+  validation ValidateSourceDocument on save
+  {
+    create;
+    field SourceBillingDocument;
+  }
+
+
+  /*
+   * Starts processing of a monitor record.
+   */
+  action StartProcessing
+    result [1] $self;
+
+
+  /*
+   * Returns an ERROR record to the appropriate processing stage.
+   */
+  action ( features : instance )
+    ResetToReady
+    result [1] $self;
+
+
+  /*
+   * Checks whether the BDR was deleted.
+   */
+  action ( features : instance )
+    CheckDeletedBDR
+    result [1] $self;
+
+
+  /*
+   * Completes BDR processing.
+   */
+  action FinishProcessing
+    parameter ZI_BC_PROCESS_RESULT
+    result [1] $self;
+
+
+  /*
+   * Checks the status of the final billing document.
+   */
+  action ( features : instance )
+    CheckBillingDocument
+    result [1] $self;
+
+
+  /*
+   * Marks an auxiliary billing document as cancelled.
+   *
+   * Used for:
+   *   1. The negative cancellation document.
+   *   2. The corresponding positive/original document.
+   *
+   * The implementation must prevent cancellation when the record
+   * already belongs to a BDR or final consolidated invoice.
+   */
+  action ( features : instance )
+    MarkCancelled
+    result [1] $self;
+
+
+  create;
+
+  update;
+
+  delete;
+
+
+  draft action Activate optimized;
+
+  draft action Discard;
+
+  draft action Edit;
+
+  draft action Resume;
+
+
+  draft determine action Prepare
+  {
+    validation ValidateSourceDocument;
+  }
+
+
+  mapping for zbc_billcons corresponding extensible
+  {
+    ConsolidationUUID         = CONSOLIDATION_UUID;
+    SourceBillingDocument     = SOURCE_BILLING_DOCUMENT;
+    SourceBillingNetAmount    = SOURCE_BILLING_NET_AMOUNT;
+    SourceBillingDate         = SOURCE_BILLING_DATE;
+    Customer                  = CUSTOMER;
+    Sucursal                  = SUCURSAL;
+    CompanyCode               = COMPANY_CODE;
+    TransactionCurrency       = TRANSACTION_CURRENCY;
+    SourceDocumentReferenceID = SOURCE_DOCUMENT_REFERENCE_ID;
+    BillingDocumentRequest    = BILLING_DOCUMENT_REQUEST;
+    ConsolidatedBillingDoc    = CONSOLIDATED_BILLING_DOC;
+    ProcessingStatus          = PROCESSING_STATUS;
+    Remarks                   = REMARKS;
+    RetryCount                = RETRY_COUNT;
+    ApplicationJobName        = APPLICATION_JOB_NAME;
+    ApplicationJobRunID       = APPLICATION_JOB_RUN_ID;
+    ProcessingStartedAt       = PROCESSING_STARTED_AT;
+    ProcessingCompletedAt     = PROCESSING_COMPLETED_AT;
+    LocalCreatedBy            = LOCAL_CREATED_BY;
+    LocalCreatedAt            = LOCAL_CREATED_AT;
+    LocalLastChangedBy        = LOCAL_LAST_CHANGED_BY;
+    LocalLastChangedAt        = LOCAL_LAST_CHANGED_AT;
+    LastChangedAt             = LAST_CHANGED_AT;
+  }
+}

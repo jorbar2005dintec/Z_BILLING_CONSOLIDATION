@@ -1,0 +1,33 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Billing Consolidation Job Tmpl",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "catalogName": "ZBC_BILLCONS_CAT"
+  },
+  "parameters": {
+    "singleValueParameters": [
+      {
+        "name": "MAXREC",
+        "value": "                                                                                                                                                                                                                                                           100"
+      }
+    ],
+    "valueRangesParameters": [
+      {
+        "name": "BILLDATE",
+        "valueRanges": []
+      },
+      {
+        "name": "BILLTYPE",
+        "valueRanges": []
+      },
+      {
+        "name": "SUCURSAL",
+        "valueRanges": []
+      }
+    ]
+  }
+}

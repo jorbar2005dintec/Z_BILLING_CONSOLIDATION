@@ -1,0 +1,23 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "collect Billing Tickets Template",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "catalogName": "ZBC_BILL_COLLECT_CAT"
+  },
+  "parameters": {
+    "singleValueParameters": [
+      {
+        "name": "LOOKBACK",
+        "value": "                                                                                                                                                                                                                                                             3"
+      },
+      {
+        "name": "MAXREC",
+        "value": "                                                                                                                                                                                                                                                          1000"
+      }
+    ]
+  }
+}

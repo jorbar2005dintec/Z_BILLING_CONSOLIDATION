@@ -1,0 +1,224 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZBC_BILL_CONS</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Billing Consolidation</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>BDR &amp;1 created successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Error creating BDR: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Deleted BDR &amp;1 confirmed; record reopened</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>BDR &amp;1 still exists</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Billing document &amp;1 created successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>No billing document found for BDR &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Record reset to Ready</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Billing document request is missing</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>BDR &amp;1 does not exist</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>Processing started</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Processing completed successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Processing failed: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Record must have status &amp;1 to check BDR &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Document &amp;1 is an auxiliary source document</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>No API result was returned for this BDR group</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>HTTP &amp;1: &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>BDR creation failed</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>BDR &amp;1 already has a consolidated billing document</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>BDR &amp;1 was not found; no related records were found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>BDR &amp;1 was deleted; &amp;2 record(s) reset to READY</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>Only records in &amp;1 status can be reset to &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>Billing-document collection started</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>No active branch configuration was found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>Source billing documents selected: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>Already collected: &amp;1; remaining eligible: &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>Creating &amp;1 collection control records</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>Collection RAP creation failed</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>Collection RAP commit failed</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>No new eligible billing documents were found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>Collection completed. Selected: &amp;1, skipped: &amp;2, created: &amp;3</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>Parameter &amp;1 was adjusted from &amp;2 to &amp;3</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>Collection batch was rolled back</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>Active branch configurations: &amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>Maximum-record limit applied: &amp;1 reduced to &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZBC_BILL_CONS</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>Billing document &amp;1 selected for branch &amp;2</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

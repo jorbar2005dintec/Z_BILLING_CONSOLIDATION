@@ -1,0 +1,376 @@
+@Metadata.layer: #CORE
+
+@UI.headerInfo: {
+  typeName: 'Billing Consolidation',
+  typeNamePlural: 'Billing Consolidations',
+  title: {
+    type: #STANDARD,
+    value: 'SourceBillingDocument'
+  },
+  description: {
+    type: #STANDARD,
+    value: 'ProcessingStatus'
+  }
+}
+
+annotate view ZC_BCBILLCONS with
+{
+  @UI.facet: [
+    {
+      id: 'GeneralInfo',
+      purpose: #STANDARD,
+      position: 10,
+      type: #IDENTIFICATION_REFERENCE,
+      label: 'General Information'
+    }
+  ]
+  @UI.hidden: true
+  ConsolidationUUID;
+
+
+  @EndUserText.label: 'Source Billing Document'
+  @UI.identification: [
+    {
+      position: 10,
+      label: 'Source Billing Document',
+      type: #WITH_INTENT_BASED_NAVIGATION,
+      semanticObject: 'BillingDocument',
+      semanticObjectAction: 'displayBillingDocument',
+      semanticObjectBinding: [
+        {
+          localElement: 'SourceBillingDocument',
+          element: 'BillingDocument'
+        }
+      ]
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 10,
+      label: 'Source Billing Document',
+      type: #WITH_INTENT_BASED_NAVIGATION,
+      semanticObject: 'BillingDocument',
+      semanticObjectAction: 'displayBillingDocument',
+      semanticObjectBinding: [
+        {
+          localElement: 'SourceBillingDocument',
+          element: 'BillingDocument'
+        }
+      ]
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 10
+    }
+  ]
+  SourceBillingDocument;
+
+
+  @EndUserText.label: 'Customer'
+  @UI.identification: [
+    {
+      position: 20,
+      label: 'Customer'
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 20,
+      label: 'Customer'
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 20
+    }
+  ]
+  Customer;
+
+
+  @EndUserText.label: 'Source Billing Date'
+  @UI.identification: [
+    {
+      position: 25,
+      label: 'Source Billing Date'
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 25,
+      label: 'Source Billing Date'
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 25
+    }
+  ]
+  SourceBillingDate;
+
+
+  @EndUserText.label: 'Sucursal'
+  @UI.identification: [
+    {
+      position: 30,
+      label: 'Sucursal'
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 30,
+      label: 'Sucursal'
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 30
+    }
+  ]
+  Sucursal;
+
+
+  @EndUserText.label: 'Company Code'
+  @UI.identification: [
+    {
+      position: 40,
+      label: 'Company Code'
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 40,
+      label: 'Company Code'
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 40
+    }
+  ]
+  CompanyCode;
+
+
+  @EndUserText.label: 'Currency'
+  @UI.identification: [
+    {
+      position: 50,
+      label: 'Currency'
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 50,
+      label: 'Currency'
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 50
+    }
+  ]
+  TransactionCurrency;
+
+
+  @EndUserText.label: 'Consolidation Status'
+  @UI.textArrangement: #TEXT_ONLY
+  @UI.identification: [
+    {
+      position: 60,
+      label: 'Consolidation Status'
+    } 
+  ]
+  @UI.lineItem: [
+    {
+      position: 60,
+      label: 'Consolidation Status'
+    },
+    {
+      position: 65,
+      label: 'Reset to Ready',
+      type: #FOR_ACTION,
+      dataAction: 'ResetToReady',
+      invocationGrouping: #CHANGE_SET
+    },
+    {
+      position: 66,
+      label: 'Check Deleted BDR',
+      type: #FOR_ACTION,
+      dataAction: 'CheckDeletedBDR',
+      invocationGrouping: #CHANGE_SET
+    },
+    {
+      position: 67,
+      label: 'Check Billing Document',
+      type: #FOR_ACTION,
+      dataAction: 'CheckBillingDocument',
+      invocationGrouping: #CHANGE_SET
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 60
+    }
+  ]
+  ProcessingStatus;
+
+
+  @EndUserText.label: 'Billing Document Request'
+  @Consumption.semanticObject: 'BillingDocumentRequest'
+  @UI.identification: [
+    {
+      position: 70,
+      label: 'Billing Document Request',
+      type: #WITH_INTENT_BASED_NAVIGATION,
+      semanticObjectAction: 'display'
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 70,
+      label: 'Billing Document Request',
+      type: #WITH_INTENT_BASED_NAVIGATION,
+      semanticObjectAction: 'display'
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 70
+    }
+  ]
+  BillingDocumentRequest;
+
+
+  @EndUserText.label: 'Consolidated Billing Document'
+
+  @UI.identification: [{
+    position: 80,
+    label: 'Consolidated Billing Document',
+    type: #WITH_INTENT_BASED_NAVIGATION,
+    semanticObject: 'BillingDocument',
+    semanticObjectAction: 'displayBillingDocument',
+    semanticObjectBinding: [{
+      localElement: 'ConsolidatedBillingDoc',
+      element: 'BillingDocument'
+    }]
+  }]
+
+  @UI.lineItem: [{
+    position: 80,
+    label: 'Consolidated Billing Document',
+    type: #WITH_INTENT_BASED_NAVIGATION,
+    semanticObject: 'BillingDocument',
+    semanticObjectAction: 'displayBillingDocument',
+    semanticObjectBinding: [{
+      localElement: 'ConsolidatedBillingDoc',
+      element: 'BillingDocument'
+    }]
+  }]
+
+  @UI.selectionField: [{
+    position: 80
+  }]
+
+  ConsolidatedBillingDoc;
+
+  @EndUserText.label: 'Processing Remarks'
+  @UI.identification: [
+    {
+      position: 90,
+      label: 'Processing Remarks'
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 90,
+      label: 'Processing Remarks'
+    }
+  ]
+  Remarks;
+
+
+  @EndUserText.label: 'Retry Count'
+  @UI.identification: [
+    {
+      position: 100,
+      label: 'Retry Count'
+    }
+  ]
+  RetryCount;
+
+
+  @EndUserText.label: 'Application Job'
+  @UI.identification: [
+    {
+      position: 110,
+      label: 'Application Job'
+    }
+  ]
+  ApplicationJobName;
+
+
+  @EndUserText.label: 'Job Run ID'
+  @UI.identification: [
+    {
+      position: 120,
+      label: 'Job Run ID'
+    }
+  ]
+  ApplicationJobRunID;
+
+
+  @EndUserText.label: 'Processing Started At'
+  @UI.identification: [
+    {
+      position: 130,
+      label: 'Processing Started At'
+    }
+  ]
+  ProcessingStartedAt;
+
+
+  @EndUserText.label: 'Processing Completed At'
+  @UI.identification: [
+    {
+      position: 140,
+      label: 'Processing Completed At'
+    }
+  ]
+  ProcessingCompletedAt;
+
+
+  @UI.hidden: true
+  LocalCreatedBy;
+
+
+  @EndUserText.label: 'Created At'
+  @UI.identification: [
+    {
+      position: 150,
+      label: 'Created At'
+    }
+  ]
+  @UI.lineItem: [
+    {
+      position: 100,
+      label: 'Created At'
+    }
+  ]
+  @UI.selectionField: [
+    {
+      position: 90
+    }
+  ]
+  LocalCreatedAt;
+
+
+  @UI.hidden: true
+  LocalLastChangedBy;
+
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+  @UI.hidden: true
+  LastChangedAt;
+}

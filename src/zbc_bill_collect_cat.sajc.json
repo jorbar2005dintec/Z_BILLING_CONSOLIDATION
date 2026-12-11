@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Collect Eligible Billing Documents",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "className": "ZCL_BC_BILL_COLLECT_JOB"
+  },
+  "parameters": [
+    {
+      "name": "MAXREC",
+      "mandatory": true
+    },
+    {
+      "name": "LOOKBACK",
+      "mandatory": true
+    }
+  ]
+}

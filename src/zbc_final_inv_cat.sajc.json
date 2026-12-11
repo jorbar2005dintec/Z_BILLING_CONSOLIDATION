@@ -1,0 +1,39 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Final invoice Job Catalog",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "className": "ZCL_BC_FINAL_INVOICE_JOB"
+  },
+  "parameters": [
+    {
+      "name": "BDR",
+      "title": "Billing Document Request",
+      "valueHelp": "ZI_BC_BDR_VH",
+      "valueHelpType": "cdsView"
+    },
+    {
+      "name": "BDRDATE",
+      "title": "Billing Document Request Date"
+    },
+    {
+      "name": "MAXREC",
+      "title": "Max Number of Records"
+    },
+    {
+      "name": "PERIOD",
+      "title": "Periodicity",
+      "valueHelp": "ZI_BC_PERIOD_VH",
+      "valueHelpType": "cdsView"
+    },
+    {
+      "name": "SUCURSAL",
+      "title": "Sucursal",
+      "valueHelp": "ZI_BC_SUCURSAL_VH",
+      "valueHelpType": "cdsView"
+    }
+  ]
+}

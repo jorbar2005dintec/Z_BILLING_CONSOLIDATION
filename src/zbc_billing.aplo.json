@@ -1,0 +1,22 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Billing Consolidation Jobs",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "subobjects": [
+    {
+      "name": "BDR_CREATE",
+      "description": "BDR creation"
+    },
+    {
+      "name": "COLLECTION",
+      "description": "Billing document collection"
+    },
+    {
+      "name": "FINAL_INV",
+      "description": "Final consolidated invoice"
+    }
+  ]
+}

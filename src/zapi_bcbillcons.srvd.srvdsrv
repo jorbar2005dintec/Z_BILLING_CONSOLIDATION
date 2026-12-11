@@ -1,0 +1,4 @@
+@EndUserText.label: 'Billing Consolidation Inbound API'
+define service ZAPI_BCBILLCONS {
+  expose ZC_BCBILLCONS_API as BillingConsolidation;
+}

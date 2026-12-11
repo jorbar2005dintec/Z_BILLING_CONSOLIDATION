@@ -1,0 +1,27 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Billing Consolidation Job Catalog\nClass\t",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "className": "ZCL_BC_CONSOL_JOB"
+  },
+  "parameters": [
+    {
+      "name": "BILLDATE",
+      "mandatory": true
+    },
+    {
+      "name": "SUCURSAL"
+    },
+    {
+      "name": "BILLTYPE"
+    },
+    {
+      "name": "MAXREC",
+      "mandatory": true
+    }
+  ]
+}

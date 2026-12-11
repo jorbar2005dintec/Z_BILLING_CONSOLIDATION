@@ -1,0 +1,148 @@
+@Metadata.layer: #CUSTOMER
+
+@UI.headerInfo: {
+
+  typeName:
+    'Billing Consolidation Status Text',
+
+  typeNamePlural:
+    'Billing Consolidation Status Texts',
+
+  title: {
+
+    type:
+      #STANDARD,
+
+    value:
+      'ProcessingStatus'
+
+  },
+
+  description: {
+
+    type:
+      #STANDARD,
+
+    value:
+      'StatusText'
+
+  }
+
+}
+
+annotate view ZI_BillingConsolidatio with
+
+{
+
+  @UI.facet: [{
+
+    id:
+      'BillingConsolidationStatus',
+
+    purpose:
+      #STANDARD,
+
+    type:
+      #IDENTIFICATION_REFERENCE,
+
+    label:
+      'Billing Consolidation Status Text',
+
+    position:
+      10
+
+  }]
+
+
+  @EndUserText.label:
+    'Language'
+
+  @UI.identification: [{
+
+    position:
+      10,
+
+    label:
+      'Language'
+
+  }]
+
+  @UI.lineItem: [{
+
+    position:
+      10,
+
+    label:
+      'Language'
+
+  }]
+
+  @UI.selectionField: [{
+
+    position:
+      10
+
+  }]
+
+  Language;
+
+
+  @EndUserText.label:
+    'Consolidation Status'
+
+  @UI.identification: [{
+
+    position:
+      20,
+
+    label:
+      'Consolidation Status'
+
+  }]
+
+  @UI.lineItem: [{
+
+    position:
+      20,
+
+    label:
+      'Consolidation Status'
+
+  }]
+
+  @UI.selectionField: [{
+
+    position:
+      20
+
+  }]
+
+  ProcessingStatus;
+
+
+  @EndUserText.label:
+    'Status Description'
+
+  @UI.identification: [{
+
+    position:
+      30,
+
+    label:
+      'Status Description'
+
+  }]
+
+  @UI.lineItem: [{
+
+    position:
+      30,
+
+    label:
+      'Status Description'
+
+  }]
+
+  StatusText;
+
+}

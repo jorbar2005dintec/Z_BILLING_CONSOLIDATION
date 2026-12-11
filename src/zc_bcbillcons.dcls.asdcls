@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_BCBILLCONS'
+@MappingRole: true
+define role ZC_BCBILLCONS {
+  grant select on ZC_BCBILLCONS
+  where INHERITING CONDITIONS FROM ENTITY ZR_BCBILLCONS REPLACING { ROOT WITH _BaseEntity };
+}
